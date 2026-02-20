@@ -1,0 +1,11 @@
+[
+    {
+        "id": 2,
+        "nombre": "Pedro",
+        "profesion_id": 2
+    },
+    {
+        "id": 3,
+        "nombre": " destornillador"
+    }
+]
