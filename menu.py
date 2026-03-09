@@ -22,6 +22,9 @@ def herramientas():
             case 4:
                 listar_herramienta()
             case 5:
+
+                categoria   _herramienta()
+            case 6:
                 print('...')
             case _:
                 print('No se encontró la opción.')
